@@ -1,0 +1,105 @@
+body{
+    font:1.6 helvetica;
+    box-sizing:border-box;
+    border-color:#F0F2F5;
+}
+.Login{
+    width:100%;
+    height:40rem;
+    display:flex;
+    border-radius:1rem;
+    align-items:center;
+    flex-wrap:wrap;
+    justify-content:space-evenly;
+}
+.Facebooktext{
+    padding:1rem;
+    font-size:4rem;
+    color:#1877F2;
+    font-weight:700;
+}
+.Title{
+    font-size:1.8rem;
+    color:black;
+    font-weight:500 ;
+}
+.LoginContainer{
+    border:white solid;
+    background-color:white ;
+    height:23rem;
+    width:26rem;
+    padding:1.3rem;
+    border-radius:.7rem;
+    margin:1.4rem;
+}
+.btn{
+    display:flex;
+    flex-direction:row;
+    width:100%;
+    background-color:#1877F2 ;
+    border:none;
+    box-sizing: border-box;
+     padding:15px 32px ;
+     justify-content: center;
+     margin: 4px 2px;
+     color:white;
+     border-radius: .5rem;
+}
+ .btns{
+    display:flex;
+    flex-direction:row;
+    width:100%;
+    background-color:#46923c ;
+    border:none;
+    box-sizing: border-box;
+     padding:15px 32px ;
+     justify-content: center;
+     margin: 4px 2px;
+     color:white;
+     border-radius: .5rem;
+     cursor:pointer;
+
+}
+.forget a{
+    color:#1877F2;
+    align-items: center;
+    justify-content: center;
+    display:flex;
+    font-size: 1rem;
+}
+.page a{
+    font-size: 1rem;
+    color:black;
+    display:inline;
+    justify-items:center;
+}
+.page{
+    font-size: 1rem;
+    padding-left: 10%;
+}
+.LoginDetails{
+    border-bottom: 1rem black solid;
+}
+.btn a{
+    color:white;
+
+}
+input[type=email]{
+    width:100%;
+    box-sizing: border-box;
+    padding: 20px 20px;
+    margin:8px 0;
+}
+input[type=password]{
+    width:100%;
+    box-sizing: border-box;
+    padding: 20px 20px;
+    margin:8px 0;
+}
+input::placeholder{
+    font-size: 1.3rem;
+}
+.btn a:hover{
+    color:black;
+    
+}
