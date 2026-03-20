@@ -2,18 +2,23 @@ import React from 'react';
 import './HeaderArea.css';
 import{Link} from 'react-router-dom';
 import f4 from "../assets/f4.jpg.jpeg";
+import hack from "../assets/hack.jpg.jpeg";
 import komal from "../assets/komal.jpg.jpeg";
 import {AiOutlineSearch,AiFillHome,AiOutlineWallet} from 'react-icons/ai';
 import{MdOndemandVideo} from 'react-icons/md';
 import{FaRegFlag,FaUsers,FaPlusCircle,FaFacebookMessenger,FaBell} from 'react-icons/fa';
 import MainArea from "../MainArea/MainArea.jsx";
-function HeaderArea(){
-    return(
+
+import Notify from "../Notify/Notify";
+
+function HeaderArea(){ 
+    return (
+        
         <div className='HomePage'>
             <div className="header">
                 <div className="first-header">
                     <div className="logo">
-                       <img src={f4}  alt="facebook logo" style={{padding:"1rem",height:"50px",position:"absolute",top:"0px",left:"0px"}}/>
+                       <img src={f4}  alt="facebook logo" style={{padding:"1rem",height:"90px",position:"absolute",top:"0px",left:"0px"}}/>
                     </div>
                     <div className="Search">
                     <AiOutlineSearch style={{height:"4rem"}}/>
@@ -30,11 +35,11 @@ function HeaderArea(){
 
                     </div>
                     <div className="Icon">
-                        <MdOndemandVideo fontsize="2.3rem" />
+                        <Link to="/Vid"><MdOndemandVideo fontsize="2.3rem" /></Link>
 
                     </div>
                     <div className="Icon">
-                        < FaUsers fontsize="2.3rem" />
+                      <Link to="/Users" >< FaUsers fontsize="2.3rem" /></Link>
 
                     </div>
                     <div className="Icon">
@@ -47,19 +52,20 @@ function HeaderArea(){
                       <FaPlusCircle fontsize="2.3rem"/>   
                     </div>
                      <div className="Plus">
-                      < FaFacebookMessenger fontsize="2.3rem"/>   
+                     <Link to="/Messege" >< FaFacebookMessenger fontsize="2.3rem"/>  </Link>
                     </div>
                      <div className="Plus">
-                      <FaBell fontsize="2.3rem"/>   
+                     <Link to="/Notify" ><FaBell fontsize="2.3rem"/> </Link>
                     </div>
                     <div className="Pluss">
-                        <img src={komal} style={{height:"40px"}}/>
+                       <Link to="/Profile"> <img src={hack} style={{height:"40px",borderRadius:"50%"}}/></Link>
                     </div>
                 </div>
 
             </div>
             <MainArea/>
         </div>
-    )
+        
+    );
 }
 export default HeaderArea;

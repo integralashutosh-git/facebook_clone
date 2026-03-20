@@ -60,37 +60,10 @@
 }
 
 .Lside{
-    height:50rem;
-    width:21%;
-    left:0;
-    flex-wrap: wrap;
-}
-.Contact{
-    display:flex;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
-    padding-left: 26rem;
-   
-
-}
-.Contacts{
-    font-size: 1.5rem;
-    font-weight: 550;
-
-}
-.icons{
-    display:flex;
-    align-items: center;
-    padding:2px 13px;
-
-}
-.chaticon{
-    margin-left: auto;
+    
+    height:200px;
     display: flex;
-    gap:15px;
-    align-items: center;
-   padding-left: 20px;  
+    flex-direction: column;
 }
 .Profilee{
     display: flex;
@@ -109,43 +82,57 @@
     padding: 2px;
 }
 .concise{
-    margin-top: 25px;
-    margin-right: 280px;
+    margin-top: 10px;
+    
+    margin-left: 20px;
+
 }
 .MainArea{
     display:grid;
     justify-content: center;
-    width:10%;
-    height:30rem;
+    width:700px;
+    height:250px;
+    
 }
+
+
 .addStory{
   color:white;
-  font-size: 1.4rem;
-  width:130px;
+  font-size: 1.2rem;
+  width:700px;
 height:12rem;
 justify-content: flex-start;
 padding-left: 5%;
 display: flex;
+
 }
 .story{
 width:200px;
 margin:3px 10px;
 display: flex;
+margin-top: 10px;
 color:white;
 align-items: center;
 flex-direction: column;
 border-radius: 0.5rem;
 background-color: black;
 }
+.story>img{
+    margin-top: 5px;
+    border: 3px solid green;
+    padding: 2px;
+}
 .messege{
+    margin:20px;
     display: grid;
-    height:17rem;
+    height:300px;
     width:90%;
-    margin-left: 2%;
+    margin-left: 5.4%;
     background-color: white;
+    border-radius: 10px;;
 }
 .post{
-    margin-top: 10%;
+    margin-top: 5px;
     display: flex;
     width:100%;
     justify-content: center;
@@ -163,6 +150,42 @@ input[type=Mind]{
     border-radius: 12px;
   
 }
-.ico{
+.iconnn{
+    font-size: smaller;
+    display: flex;
+    padding-left: 9px;
+    margin-left: 12px;
+}
+
+.arr{
     display:flex;
+}
+.no-more {
+  text-align: center;
+  margin-top: 30px;
+  color: #555;
+}
+
+.no-more h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.no-more p {
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.fol {
+  background-color: blue;
+  color:white ;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.fol:hover {
+  background-color: green;
 }

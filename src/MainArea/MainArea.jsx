@@ -1,4 +1,5 @@
 import React from 'react';
+import {Link} from "react-router-dom";
 import './MainArea.css';
 import komal from "../assets/komal.jpg.jpeg";
 import hack from "../assets/hack.jpg.jpeg";
@@ -7,6 +8,7 @@ import trend from "../assets/trend.jpeg";
 import krishna from "../assets/krishna.jpeg";
 import face from "../assets/face.jpeg";
 import flower from "../assets/flower.jpeg";
+import flower2 from "../assets/flower2.jpeg";
 import i from "../assets/i.jpg";
 import shadow from "../assets/shadow.png";
 import sagarRatna from "../assets/sagarRatna.jpg";
@@ -19,8 +21,8 @@ function MainArea(){
         <div className="Main">
            <div className="Rside">
             <div className="Profile">
-             <img src={komal} style={{height:"50px",padding:"1rem"}}/>
-             Komal Singh
+             <Link to="/Profile"><img src={hack} style={{height:"70px",padding:"1rem",borderRadius:"50%"}}/></Link>
+             <div>Logic legends</div>
             </div>
             <div  className="Pro">
                 <FaFontAwesomeFlag color="green" fontSize="1.5rem"/>
@@ -35,7 +37,7 @@ function MainArea(){
                 <div>Messenger Kids</div>
             </div>
             <div  className="Pro">
-                <FaUserFriends color="blue" fontSize="1.5rem"/>
+               <Link to="/Users"> <FaUserFriends color="blue" fontSize="1.5rem"/></Link>
                 <div>Friends</div>
             </div>
             <div  className="Pro">
@@ -47,7 +49,7 @@ function MainArea(){
                 <img src={hack} style={{height:"30px",padding:"1rem"}}/>React Developer
             </div>
             <div className="Profiles">
-                <img src={meanstack} style={{height:"30px",padding:"1rem"}}/>Mean Stack
+                <img src={flower2} style={{height:"30px",padding:"1rem"}}/>Mean Stack
             </div>
             <div className="Profiles">
                 <img src={js} style={{height:"30px",padding:"1rem"}}/>Java Script
@@ -68,7 +70,7 @@ function MainArea(){
               <br></br>
                <br></br>
                 <br></br>
-                 Komal 
+                 <div className="st">Logic legend</div>
             </div>
              <div className="story">
              <img src={flower} style={{height:"60px",width:"50px",borderRadius:"50%"}}/>
@@ -76,7 +78,7 @@ function MainArea(){
                <br></br>
                 <br></br>
                  <br></br>
-                 Flower
+                 <div className="st">Flower</div>
             </div>
              <div className="story">
              <img src={trend} style={{height:"60px",width:"50px",borderRadius:"50%"}}/>
@@ -84,7 +86,7 @@ function MainArea(){
               <br></br>
                <br></br>
                 <br></br>
-                 Bhumi
+               <p>Bhumi</p> 
             </div>
              <div className="story">
              <img src={krishna} style={{height:"60px",width:"50px",borderRadius:"50%"}}/>
@@ -92,7 +94,7 @@ function MainArea(){
                <br></br>
                 <br></br>
                  <br></br>
-                 Shyam
+                <div className="st">Shyam</div>
             </div>
             </div>
             <div className="messege">
@@ -102,45 +104,37 @@ function MainArea(){
            <input type="Mind" placeholder="What's on your mind?,Komal!"></input>
           </div>
           <div className="Call">
-            <div className="ico">
-                <div className="icon">
+            <div className="arr">
+                <div className="iconnn">
                     <MdVideoCall fontSize="2rem" color="red"/>
-                    <div>LiveVideo</div>
+                    <div><p>&nbsp;&nbsp;LiveVideo</p></div>
                 </div>
-                 <div className="icon">
+                 <div className="iconnn">&nbsp;&nbsp;
                     <AiFillFileImage fontSize="2rem" color="green"/>
-                     <div>Photo/video</div>
+                     <div><p>&nbsp;&nbsp;Photo/video</p></div>
                 </div>
-                 <div className="icon">
+                 <div className="iconnn">&nbsp;&nbsp;
                     <FaGrin fontSize="2rem" color="orange"/>
-                     <div>Feeling/activity</div>
+                     <div><p>&nbsp;&nbsp;Feeling/activity</p></div>
                 </div>
             </div>
+
           </div>
+          <div className="no-more">
+  <h3>No more posts</h3>
+  <p>Add more friends to see more posts in your feed.</p>
+
+  <Link to="/Users"><button className="fol">Find Friends</button></Link>
+</div>
+    
                 </div>
-             
            </div>
            </div>
+           
            <div className="Lside">
-           <div className="Contact">
-             <div className="Contacts">
-                Contacts
-             
-           </div>
-           <div className="chaticon">
-            <div className="icons">
-                <MdVideoCall fontSize="1.6rem"/>
-            </div>
-            <div className="icons">
-                <FaSearch fontSize="1.6rem" />
-            </div>
-            <div className="icons">
-                <MdMoreHoriz fontSize="1.6rem" />
-            </div>
-            </div>
-           </div>
            </div>
            <div className="concise">
+            <h4>Contacts</h4>
             <div className="Profilee">
                 <img src={komal} style={{height:"40px",fontSize:"1.5rem"}}/>
                 <div>Komal Singh</div>
